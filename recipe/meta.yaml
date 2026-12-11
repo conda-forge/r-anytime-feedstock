@@ -3,7 +3,7 @@
 
 package:
   name: r-anytime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8cb58bece2a164ac6232ba40c8050a7c160e9da5f0953148722abae8356f7715
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
